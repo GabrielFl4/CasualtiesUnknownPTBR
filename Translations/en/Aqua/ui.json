@@ -1,0 +1,23 @@
+{
+  "aqua.welcome.titleGradientPart": "BRAZILIAN PORTUGUESE",
+  "aqua.welcome.title": "BRAZILIAN PORTUGUESE",
+  "aqua.welcome.body": "This mod is still under development.\nI plan to support more mods over time!\n\nIf you find untranslated text or have a suggestion,\ncome talk to me!",
+  "aqua.welcome.signature": "Made with love, AquaLoco",
+  "aqua.welcome.discord": "Discord",
+  "aqua.welcome.unavailable": "{0} unavailable",
+  "aqua.tooltip.discord": "Join the Discord server",
+  "aqua.tooltip.rpc.on": "Translate Rich Presence -| ON |-",
+  "aqua.tooltip.rpc.off": "Translate Rich Presence -| OFF |-",
+  "aqua.tooltip.protogen": "Hands off my face!",
+  "aqua.menu.configurationHint": "CONFIGURABLE!",
+  "aqua.settings.open": "Settings",
+  "aqua.settings.configure": "Configure",
+  "aqua.settings.subtitle": "SETTINGS",
+  "aqua.settings.discord": "Translate Discord activity",
+  "aqua.settings.discord.description": "Translates the activity shown on your Discord profile.",
+  "aqua.settings.names": "Original character names",
+  "aqua.settings.names.description": "Use Experiment and Milky instead of Experimento and Leitoso.",
+  "aqua.settings.super": "SUPER BR mode",
+  "aqua.settings.super.description": "I'm not responsible for this... please don't sue me </3",
+  "aqua.settings.hint": "To remove the translation, go to <b>settings -> language</b>\nand select another language."
+}

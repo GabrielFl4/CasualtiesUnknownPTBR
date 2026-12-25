@@ -1,0 +1,22 @@
+{
+  "aqua.compatibility.title": "Versões não testadas",
+  "aqua.compatibility.game.older": "Seu jogo é anterior à versão testada com a tradução",
+  "aqua.compatibility.game.newer": "Seu jogo é posterior à versão testada com a tradução",
+  "aqua.compatibility.game.variant": "Esta edição do jogo difere da versão testada com a tradução",
+  "aqua.compatibility.game.installed": "INSTALADA",
+  "aqua.compatibility.game.tested": "TESTADA",
+  "aqua.compatibility.game.header": "JOGO",
+  "aqua.compatibility.mods.header": "MODS",
+  "aqua.compatibility.mods.summary": "Foram encontradas versões inesperadas na instalação.",
+  "aqua.compatibility.message": "Você pode continuar, mas textos e integrações podem aparecer em inglês ou falharem.",
+  "aqua.compatibility.contactPrefix": "Dúvidas? Entre em contato com",
+  "aqua.compatibility.contactUser": "gabrielfl4",
+  "aqua.compatibility.contactSuffix": "na comunidade BR no Discord.",
+  "aqua.compatibility.copied": "Texto copiado!",
+  "aqua.compatibility.continue": "Continuar",
+  "aqua.compatibility.footer": "Hm... tem alguma coisa errada...",
+  "aqua.compatibility.status.untested": "Versão não testada",
+  "aqua.compatibility.status.partial": "Suporte parcial",
+  "aqua.compatibility.status.unavailable": "Integração indisponível",
+  "aqua.compatibility.status.missingCapability": "Capability ausente"
+}

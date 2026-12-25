@@ -1,0 +1,46 @@
+Casualties Unknown PT-BR
+Licença de uso proprietária
+
+Copyright (c) 2026 Gabriel Morandim Rodrigues (AquaLoco) e colaboradores.
+Todos os direitos reservados.
+
+1. Abrangência
+
+Esta licença se aplica ao código, à tradução, às ilustrações e aos desenhos
+de glifos originais criados para Casualties Unknown PT-BR, na medida dos
+direitos que cada colaborador detém sobre sua contribuição.
+
+2. Uso pessoal
+
+Você pode baixar e instalar o mod, usá-lo para jogar Casualties Unknown e
+guardar cópias de segurança para uso próprio. Você pode compartilhar capturas
+de tela, vídeos de partidas, transmissões ao vivo e o link oficial do projeto.
+
+3. Reutilização e redistribuição
+
+Ressalvados os usos permitidos por esta licença ou pela legislação aplicável,
+é necessária autorização prévia por escrito do respectivo titular para
+extrair, copiar, adaptar, redistribuir ou incorporar o material abrangido a
+outro projeto, assim como para realizar engenharia reversa, descompilar ou
+desmontar o código original do mod. As mesmas condições se aplicam ao
+trabalho manual e ao realizado com ferramentas automatizadas, inclusive
+sistemas de inteligência artificial.
+
+4. Desenvolvimento autorizado
+
+Cada titular conserva a liberdade de trabalhar em suas próprias contribuições
+e de autorizar outras pessoas a fazê-lo. Gabriel Morandim Rodrigues e os
+colaboradores que atuem com autorização do respectivo titular podem usar as
+ferramentas de sua escolha para desenvolver, inspecionar, testar e manter o
+mod dentro dos limites dessa autorização. Isso inclui a inspeção de uma
+versão distribuída.
+
+5. Direitos de terceiros
+
+O jogo, as fontes de origem e os demais materiais de terceiros seguem seus
+próprios termos. Quando esses termos abrangem uma obra derivada, também
+regem essa obra. Os créditos das fontes e os avisos aplicáveis acompanham a
+distribuição. Ficam resguardados os direitos previstos na legislação aplicável.
+
+Pedidos de autorização podem ser encaminhados ao responsável pelo projeto em
+https://github.com/GabrielFl4/CasualtiesUnknownPTBR

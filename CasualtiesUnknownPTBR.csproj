@@ -1,0 +1,96 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>CasualtiesUnknownPTBR</AssemblyName>
+    <RootNamespace>CasualtiesUnknownPTBR</RootNamespace>
+    <AquaTypographyRoot Condition="'$(AquaTypographyRoot)' == ''">$(MSBuildProjectDirectory)\Assets\Fontes</AquaTypographyRoot>
+    <Version>1.1.0</Version>
+    <Deterministic>true</Deterministic>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+
+    <GameFolderName>Casualties Unknown</GameFolderName>
+    <SupportedGameRelease>1.1.0</SupportedGameRelease>
+    <ExpectedLanguageVersion>1.1.0</ExpectedLanguageVersion>
+    <MinimumMainEntries>604</MinimumMainEntries>
+    <MinimumBuildingEntries>261</MinimumBuildingEntries>
+    <MinimumMoodleEntries>345</MinimumMoodleEntries>
+    <MinimumOtherEntries>1197</MinimumOtherEntries>
+
+    <GameDir Condition="'$(GameDir)' == '' and '$(CASUALTIES_UNKNOWN_DIR)' != ''">$(CASUALTIES_UNKNOWN_DIR)</GameDir>
+    <GameDir Condition="'$(GameDir)' == ''">$(MSBuildProjectDirectory)\..\$(GameFolderName)</GameDir>
+    <ResolvedGameDir>$([System.IO.Path]::GetFullPath('$(GameDir)'))</ResolvedGameDir>
+    <ManagedDir>$(ResolvedGameDir)\CasualtiesUnknown_Data\Managed</ManagedDir>
+    <BepInExCoreDir>$(ResolvedGameDir)\BepInEx\core</BepInExCoreDir>
+    <DefaultItemExcludes>$(DefaultItemExcludes);**/bin/**;**/obj/**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- As DLLs do jogo ficam na instalação do jogador. -->
+    <Reference Include="0Harmony" HintPath="$(BepInExCoreDir)\0Harmony.dll" Private="false" />
+    <Reference Include="BepInEx" HintPath="$(BepInExCoreDir)\BepInEx.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(ManagedDir)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Newtonsoft.Json" HintPath="$(ManagedDir)\Newtonsoft.Json.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(ManagedDir)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.AudioModule" HintPath="$(ManagedDir)\UnityEngine.AudioModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AssetBundleModule" HintPath="$(ManagedDir)\UnityEngine.AssetBundleModule.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(ManagedDir)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.ImageConversionModule" HintPath="$(ManagedDir)\UnityEngine.ImageConversionModule.dll" Private="false" />
+    <Reference Include="UnityEngine.IMGUIModule" HintPath="$(ManagedDir)\UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(ManagedDir)\UnityEngine.InputLegacyModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(ManagedDir)\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(ManagedDir)\UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextCoreFontEngineModule" HintPath="$(ManagedDir)\UnityEngine.TextCoreFontEngineModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(ManagedDir)\UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="Unity.TextMeshPro" HintPath="$(ManagedDir)\Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="DiscordRPC" HintPath="$(ManagedDir)\DiscordRPC.dll" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+    <EmbeddedResource Include="Assets\LastStand\*.png">
+      <LogicalName>Aqua.LastStand.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Assets\Welcome\*.png;Assets\Compatibility\warning.png">
+      <LogicalName>Aqua.Menu.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <WelcomeSound Include="Assets\Welcome\welcome_open.ogg;Assets\Welcome\welcome_close.ogg" />
+    <EmbeddedResource Include="$(AquaTypographyRoot)\**\*.aqua;$(AquaTypographyRoot)\**\*.aqdos">
+      <LogicalName>Aqua.Fonts.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <None Update="Translations\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="GameLanguage\pt-BR-Aqua.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <Target Name="GenerateRuntimeGameProfile" BeforeTargets="CoreCompile" Condition="'$(MSBuildProjectName)' == 'CasualtiesUnknownPTBR'">
+    <WriteLinesToFile File="$(IntermediateOutputPath)BuiltGameProfile.g.cs" Overwrite="true" WriteOnlyWhenDifferent="true" Encoding="UTF-8"
+      Lines="namespace CasualtiesUnknownPTBR.Core { internal static class BuiltGameProfile { internal const string LanguageVersion = &quot;$(ExpectedLanguageVersion)&quot;%3B internal const string GameRelease = &quot;$(SupportedGameRelease)&quot;%3B internal const int MainEntries = $(MinimumMainEntries)%3B internal const int BuildingEntries = $(MinimumBuildingEntries)%3B internal const int MoodleEntries = $(MinimumMoodleEntries)%3B internal const int OtherEntries = $(MinimumOtherEntries)%3B } }" />
+    <ItemGroup>
+      <Compile Include="$(IntermediateOutputPath)BuiltGameProfile.g.cs" />
+    </ItemGroup>
+  </Target>
+  <Target Name="VerifyGameProfile" BeforeTargets="ResolveAssemblyReferences">
+    <PropertyGroup>
+      <AssemblySearchPaths>{HintPathFromItem};{TargetFrameworkDirectory};{RawFileName}</AssemblySearchPaths>
+    </PropertyGroup>
+    <Error Condition="!Exists('$(ManagedDir)\Assembly-CSharp.dll')" Text="Assembly-CSharp.dll não encontrado em $(ManagedDir). Defina GameDir ou CASUALTIES_UNKNOWN_DIR para o jogo completo." />
+    <Error Condition="!Exists('$(ResolvedGameDir)\CasualtiesUnknown_Data\Lang\EN.json')" Text="EN.json oficial ausente em GameDir." />
+    <Error Condition="!Exists('$(BepInExCoreDir)\BepInEx.dll')" Text="BepInEx.dll ausente em GameDir." />
+  </Target>
+
+  <!-- O FFmpeg roda na compilação. O jogo já recebe os dois sons em PCM. -->
+  <Target Name="PrepareWelcomeAudio" BeforeTargets="PrepareForBuild">
+    <MakeDir Directories="$(IntermediateOutputPath)AquaAudio" />
+    <Exec Command="ffmpeg -nostdin -hide_banner -loglevel error -xerror -y -i &quot;%(WelcomeSound.FullPath)&quot; -map 0:a:0 -af aresample=first_pts=0 -ac 1 -ar 44100 -f f32le &quot;$(IntermediateOutputPath)AquaAudio/%(WelcomeSound.Filename).pcm&quot;" />
+    <ItemGroup>
+      <EmbeddedResource Include="@(WelcomeSound->'$(IntermediateOutputPath)AquaAudio/%(Filename).pcm')">
+        <LogicalName>Aqua.Menu.%(Filename).pcm</LogicalName>
+      </EmbeddedResource>
+      <FileWrites Include="@(WelcomeSound->'$(IntermediateOutputPath)AquaAudio/%(Filename).pcm')" />
+    </ItemGroup>
+  </Target>
+</Project>

@@ -1,0 +1,11 @@
+* text=auto
+*.cs text eol=lf
+*.csproj text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+LICENSE text eol=lf
+*.json -text whitespace=cr-at-eol
+*.png binary
+*.ogg binary
+*.aqua binary
+*.aqdos binary

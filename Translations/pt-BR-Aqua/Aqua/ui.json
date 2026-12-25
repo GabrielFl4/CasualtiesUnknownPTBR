@@ -1,0 +1,23 @@
+{
+  "aqua.welcome.titleGradientPart": "PORTUGUÊS BRASILEIRO",
+  "aqua.welcome.title": "PORTUGUÊS BRASILEIRO",
+  "aqua.welcome.body": "Esta versão do mod ainda está em desenvolvimento.\nAo longo do tempo, pretendo cobrir mais mods!\n\nSe encontrar algum texto não traduzido ou tiver sugestões,\nfala comigo!",
+  "aqua.welcome.signature": "Feito com amor, AquaLoco",
+  "aqua.welcome.discord": "Discord",
+  "aqua.welcome.unavailable": "{0} indisponível",
+  "aqua.tooltip.discord": "Entrar no servidor do Discord",
+  "aqua.tooltip.rpc.on": "Traduzir Rich Presence -| ON |-",
+  "aqua.tooltip.rpc.off": "Traduzir Rich Presence -| OFF |-",
+  "aqua.tooltip.protogen": "Tira a mão da minha cara!",
+  "aqua.menu.configurationHint": "CONFIGURÁVEL!",
+  "aqua.settings.open": "Configurações",
+  "aqua.settings.configure": "Configurar",
+  "aqua.settings.subtitle": "CONFIGURAÇÕES",
+  "aqua.settings.discord": "Traduzir a atividade do Discord",
+  "aqua.settings.discord.description": "Traduz a atividade exibida no seu perfil do Discord.",
+  "aqua.settings.names": "Nomes originais dos personagens",
+  "aqua.settings.names.description": "Usa Experiment e Milky no lugar de Experimento e Leitoso.",
+  "aqua.settings.super": "Modo SUPER BR",
+  "aqua.settings.super.description": "Eu não me responsabilizo por isso... não me processem </3",
+  "aqua.settings.hint": "Para remover a tradução, vá para <b>configurações -> idioma</b>\ne selecione outra linguagem."
+}

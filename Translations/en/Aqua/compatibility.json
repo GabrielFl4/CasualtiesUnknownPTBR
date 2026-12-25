@@ -1,0 +1,22 @@
+{
+  "aqua.compatibility.title": "Untested versions",
+  "aqua.compatibility.game.older": "Your game is older than the version tested with the translation",
+  "aqua.compatibility.game.newer": "Your game is newer than the version tested with the translation",
+  "aqua.compatibility.game.variant": "This edition of the game differs from the version tested with the translation",
+  "aqua.compatibility.game.installed": "INSTALLED",
+  "aqua.compatibility.game.tested": "TESTED",
+  "aqua.compatibility.game.header": "GAME",
+  "aqua.compatibility.mods.header": "MODS",
+  "aqua.compatibility.mods.summary": "Unexpected versions were found in your installation.",
+  "aqua.compatibility.message": "Continue if you must, but know that dragons dwell ahead.",
+  "aqua.compatibility.contactPrefix": "Questions? Contact",
+  "aqua.compatibility.contactUser": "gabrielfl4",
+  "aqua.compatibility.contactSuffix": "in the Brazilian community on Discord.",
+  "aqua.compatibility.copied": "Text copied!",
+  "aqua.compatibility.continue": "Continue",
+  "aqua.compatibility.footer": "Hm... something is wrong...",
+  "aqua.compatibility.status.untested": "Untested version",
+  "aqua.compatibility.status.partial": "Partial support",
+  "aqua.compatibility.status.unavailable": "Integration unavailable",
+  "aqua.compatibility.status.missingCapability": "Missing capability"
+}
